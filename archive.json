@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-11-26T06:51:37.585425+00:00",
+  "timestamp": "2026-12-03T23:45:49.476496+00:00",
   "repo": "ietf-wg-ppm/draft-ietf-ppm-dap",
   "labels": [
     {
@@ -95294,6 +95294,48 @@
       },
       "comments": [],
       "reviews": []
+    },
+    {
+      "number": 805,
+      "id": "PR_kwDOFEJYQs8AAAABT9R0BQ",
+      "title": "prepare to publish draft-ietf-ppm-dap-21",
+      "url": "https://github.com/ietf-wg-ppm/draft-ietf-ppm-dap/pull/805",
+      "state": "MERGED",
+      "author": "tgeoghegan",
+      "authorAssociation": "COLLABORATOR",
+      "assignees": [],
+      "labels": [],
+      "body": "",
+      "createdAt": "2026-12-03T20:22:24Z",
+      "updatedAt": "2026-12-03T22:42:54Z",
+      "baseRepository": "ietf-wg-ppm/draft-ietf-ppm-dap",
+      "baseRefName": "main",
+      "baseRefOid": "47d0268f7c5a9eae6c082fbcda52dac9e765ffaf",
+      "headRepository": "ietf-wg-ppm/draft-ietf-ppm-dap",
+      "headRefName": "prepare-draft-21",
+      "headRefOid": "ef25ea22d50f04a6658ff793c19e743d1658b73c",
+      "closedAt": "2026-12-03T22:42:54Z",
+      "mergedAt": "2026-12-03T22:42:54Z",
+      "mergedBy": "tgeoghegan",
+      "mergeCommit": {
+        "oid": "16e64b50bf5a4a1d67c102723578cfbda309d5c9"
+      },
+      "comments": [],
+      "reviews": [
+        {
+          "id": "PRR_kwDOFEJYQs8AAAABcDrjlA",
+          "commit": {
+            "abbreviatedOid": "ef25ea2"
+          },
+          "author": "cjpatton",
+          "authorAssociation": "COLLABORATOR",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-12-03T20:26:20Z",
+          "updatedAt": "2026-12-03T20:26:20Z",
+          "comments": []
+        }
+      ]
     }
   ]
 }
