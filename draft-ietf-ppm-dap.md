@@ -187,6 +187,10 @@ aggregator.
 
 (RFC EDITOR: Remove this section.)
 
+22:
+
+- IANA considerations tweaks (#807)
+
 21:
 
 - Non-breaking fixes to time type specifications (#800, #801, #802)
@@ -4845,9 +4849,10 @@ The initial contents of this registry listed in {{batch-mode-id}}.
 
 | Value  | Name              | Reference                                  |
 |:-------|:------------------|:-------------------------------------------|
-| `0x00` | `reserved`        | {{batch-modes}} of RFC XXXX                |
+| `0x00` | `RESERVED`        | {{batch-modes}} of RFC XXXX                |
 | `0x01` | `time_interval`   | {{time-interval-batch-mode}} of RFC XXXX   |
 | `0x02` | `leader_selected` | {{leader-selected-batch-mode}} of RFC XXXX |
+| `0x03-0xFF` | Unassigned | |
 {: #batch-mode-id title="Initial contents of the DAP Batch Mode Identifiers
 registry."}
 
@@ -4870,8 +4875,9 @@ The initial contents of this registry are listed in {{task-extension-id}}.
 
 | Value    | Name            | Reference                                |
 |:---------|:----------------|:-----------------------------------------|
-| `0x0000` | `reserved`      | {{task-extensions-registry}} of RFC XXXX |
+| `0x0000` | `RESERVED`      | {{task-extensions-registry}} of RFC XXXX |
 | `0x0001` | `task_interval` | {{task-interval-extension}} of RFC XXXX  |
+| `0x0002-0xFFFF` | Unassigned | |
 {: #task-extension-id title="Initial contents of the Task Extensions registry."}
 
 ### Aggregation Job Extensions Registry {#agg-job-extensions-registry}
@@ -4894,8 +4900,9 @@ The initial contents of this registry are listed in {{agg-job-extension-id}}.
 
 | Value    | Name                        | Reference                                             |
 |:---------|:----------------------------|:------------------------------------------------------|
-| `0x0000` | `reserved`                  | {{agg-job-extensions-registry}} of RFC XXXX           |
+| `0x0000` | `RESERVED`                  | {{agg-job-extensions-registry}} of RFC XXXX           |
 | `0x0001` | `leader_selected_batch_id`  | {{leader-selected-batch-id-extension}} of RFC XXXX    |
+| `0x0002-0xFFFF` | Unassigned | |
 {: #agg-job-extension-id title="Initial contents of the DAP Aggregation Job Extension
 Identifiers registry"}
 
@@ -4918,7 +4925,8 @@ The initial contents of this registry are listed in {{report-extension-id}}.
 
 | Value    | Name              | Reference |
 |:---------|:------------------|:----------|
-| `0x0000` | `reserved`        | {{report-extensions-registry}} of RFC XXXX |
+| `0x0000` | `RESERVED`        | {{report-extensions-registry}} of RFC XXXX |
+| `0x0001-0xFFFF` | Unassigned | |
 {: #report-extension-id title="Initial contents of the DAP Report Extension
 Identifiers registry."}
 
@@ -4942,7 +4950,8 @@ The initial contents of this registry are listed in {{collect-extension-id}}.
 
 | Value    | Name              | Reference |
 |:---------|:------------------|:----------|
-| `0x0000` | `reserved`        | RFC XXXX  |
+| `0x0000` | `RESERVED`        | RFC XXXX  |
+| `0x0001-0xFFFF` | Unassigned | |
 {: #collect-extension-id title="Initial contents of the DAP Collection Job Extension
 Identifiers registry."}
 
@@ -4964,7 +4973,7 @@ The initial contents of this registry are listed below in {{report-error-id}}.
 
 | Value  | Name                          | Reference                         |
 |:-------|:------------------------------|:----------------------------------|
-| `0x00` | `reserved`                    | {{basic-definitions}} of RFX XXXX |
+| `0x00` | `RESERVED`                    | {{basic-definitions}} of RFX XXXX |
 | `0x01` | `batch_collected`             | {{basic-definitions}} of RFX XXXX |
 | `0x02` | `report_replayed`             | {{basic-definitions}} of RFX XXXX |
 | `0x03` | `report_dropped`              | {{basic-definitions}} of RFX XXXX |
@@ -4975,6 +4984,7 @@ The initial contents of this registry are listed below in {{report-error-id}}.
 | `0x08` | `report_too_early`            | {{basic-definitions}} of RFX XXXX |
 | `0x09` | `unknown_verification_key_id` | {{basic-definitions}} of RFC XXXX |
 | `0x0A` | `unsupported_extension`       | {{basic-definitions}} of RFC XXXX |
+| `0x0B-0xFF` | Unassigned | |
 {: #report-error-id title="Initial contents of the DAP Report Error Identifiers
 registry."}
 
