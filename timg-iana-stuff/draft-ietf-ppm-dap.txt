@@ -5,14 +5,14 @@
 Network Working Group                                       T. Geoghegan
 Internet-Draft                                                      ISRG
 Intended status: Standards Track                               C. Patton
-Expires: 11 June 2027                                         Cloudflare
+Expires: 12 June 2027                                         Cloudflare
                                                                B. Pitman
                                                                     ISRG
                                                              E. Rescorla
                                                              Independent
                                                               C. A. Wood
                                                               Cloudflare
-                                                         8 December 2026
+                                                         9 December 2026
 
 
   Distributed Aggregation Protocol for Privacy Preserving Measurement
@@ -64,7 +64,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 11 June 2027.
+   This Internet-Draft will expire on 12 June 2027.
 
 Copyright Notice
 
@@ -212,6 +212,10 @@ Table of Contents
 1.1.  Change Log
 
    (RFC EDITOR: Remove this section.)
+
+   22:
+
+   *  IANA considerations tweaks (#807)
 
    21:
 
