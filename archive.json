@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-03T23:45:49.476496+00:00",
+  "timestamp": "2026-12-10T12:59:27.511786+00:00",
   "repo": "ietf-wg-ppm/draft-ietf-ppm-dap",
   "labels": [
     {
@@ -14391,6 +14391,30 @@
           "body": "Deb Cooley points out we should update our reference for TLS from RFC 8446 to 9846.",
           "createdAt": "2026-11-20T19:49:53Z",
           "updatedAt": "2026-11-20T19:49:53Z"
+        }
+      ]
+    },
+    {
+      "number": 806,
+      "id": "I_kwDOFEJYQs8AAAABmf7CKQ",
+      "title": "IANA feedback on draft-ietf-ppm-dap-20",
+      "url": "https://github.com/ietf-wg-ppm/draft-ietf-ppm-dap/issues/806",
+      "state": "OPEN",
+      "author": "tgeoghegan",
+      "authorAssociation": "COLLABORATOR",
+      "assignees": [],
+      "labels": [],
+      "body": "Deb Cooley circulated draft-ietf-ppm-dap-20 to some IANA review function who shared the following feedback:\n\n> Section 9.1:\n> \n> - Unless we're being asked to register the protocol messages somewhere, it looks like most of this section, apart from the media type registration template and the instruction to us to register the type, belongs somewhere outside the IANA Considerations section. It's confusing for us (are there actions here?), and readers may skip the IANA section if they aren't looking for something like registration instructions or an initial table of registrations.\n> \n> - A reminder to the authors: when the media type template is ready, they should send it to [media-types@ietf.org](mailto:media-types@ietf.org) for an informal review. (There is no formal expert review for media types registered by IETF-stream RFCs, as confirmed by Ned Freed.)\n> \n> Minor notes about other subsections:\n> \n> - Assuming that I'm understanding \"one-byte identifier\" and \"two-byte identifier\" correctly here, please add one of these lines to each table, with a blank \"Reference\" field, and the first value replaced with whatever the value might be:\n> \n> 0x03-0xFF | Unassigned\n> 0x0003-0xFFFF | Unassigned\n> \n> - In the tables, \"Reserved\" should be capitalized. It's a term from RFC 8126, Section 6.\n> \n> - Just for future reference, the RFC Editor will always change future-tense instructions to past-tense actions in the IANA Considerations section (although I guess they might not having the instances pointed out?).",
+      "createdAt": "2026-12-08T18:51:25Z",
+      "updatedAt": "2026-12-08T18:55:22Z",
+      "closedAt": null,
+      "comments": [
+        {
+          "author": "tgeoghegan",
+          "authorAssociation": "COLLABORATOR",
+          "body": "#807 addresses the easy parts of this, bullets 3 and 4.\n\nI don't know what to do about bullet 1. If this text doesn't belong in IANA considerations, then I don't know where to put it. I invite suggestions or even better, diffs.",
+          "createdAt": "2026-12-08T18:55:22Z",
+          "updatedAt": "2026-12-08T18:55:22Z"
         }
       ]
     }
@@ -95333,6 +95357,46 @@
           "body": "",
           "createdAt": "2026-12-03T20:26:20Z",
           "updatedAt": "2026-12-03T20:26:20Z",
+          "comments": []
+        }
+      ]
+    },
+    {
+      "number": 807,
+      "id": "PR_kwDOFEJYQs8AAAABVORJNQ",
+      "title": "IANA feedback on registries",
+      "url": "https://github.com/ietf-wg-ppm/draft-ietf-ppm-dap/pull/807",
+      "state": "OPEN",
+      "author": "tgeoghegan",
+      "authorAssociation": "COLLABORATOR",
+      "assignees": [],
+      "labels": [],
+      "body": "- `reserved` -> `RESERVED`\n- explicitly indicate unassigned codepoint ranges",
+      "createdAt": "2026-12-08T18:53:34Z",
+      "updatedAt": "2026-12-09T17:12:37Z",
+      "baseRepository": "ietf-wg-ppm/draft-ietf-ppm-dap",
+      "baseRefName": "main",
+      "baseRefOid": "16e64b50bf5a4a1d67c102723578cfbda309d5c9",
+      "headRepository": "ietf-wg-ppm/draft-ietf-ppm-dap",
+      "headRefName": "timg-iana-stuff",
+      "headRefOid": "503ea3336d8af30511e4c2d1e31c1c27ebc36198",
+      "closedAt": null,
+      "mergedAt": null,
+      "mergedBy": null,
+      "mergeCommit": null,
+      "comments": [],
+      "reviews": [
+        {
+          "id": "PRR_kwDOFEJYQs8AAAABdLa5pA",
+          "commit": {
+            "abbreviatedOid": "8fccd20"
+          },
+          "author": "cjpatton",
+          "authorAssociation": "COLLABORATOR",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-12-09T02:25:18Z",
+          "updatedAt": "2026-12-09T02:25:18Z",
           "comments": []
         }
       ]
