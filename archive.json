@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-10T12:59:27.511786+00:00",
+  "timestamp": "2026-12-15T18:19:02.507555+00:00",
   "repo": "ietf-wg-ppm/draft-ietf-ppm-dap",
   "labels": [
     {
@@ -95373,7 +95373,7 @@
       "labels": [],
       "body": "- `reserved` -> `RESERVED`\n- explicitly indicate unassigned codepoint ranges",
       "createdAt": "2026-12-08T18:53:34Z",
-      "updatedAt": "2026-12-09T17:12:37Z",
+      "updatedAt": "2026-12-14T14:28:52Z",
       "baseRepository": "ietf-wg-ppm/draft-ietf-ppm-dap",
       "baseRefName": "main",
       "baseRefOid": "16e64b50bf5a4a1d67c102723578cfbda309d5c9",
@@ -95397,6 +95397,19 @@
           "body": "",
           "createdAt": "2026-12-09T02:25:18Z",
           "updatedAt": "2026-12-09T02:25:18Z",
+          "comments": []
+        },
+        {
+          "id": "PRR_kwDOFEJYQs8AAAABeXL7bA",
+          "commit": {
+            "abbreviatedOid": "503ea33"
+          },
+          "author": "jcjones",
+          "authorAssociation": "CONTRIBUTOR",
+          "state": "APPROVED",
+          "body": "",
+          "createdAt": "2026-12-14T14:28:52Z",
+          "updatedAt": "2026-12-14T14:28:52Z",
           "comments": []
         }
       ]
