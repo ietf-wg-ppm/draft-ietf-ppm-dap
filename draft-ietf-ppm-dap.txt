@@ -5,14 +5,14 @@
 Network Working Group                                       T. Geoghegan
 Internet-Draft                                                      ISRG
 Intended status: Standards Track                               C. Patton
-Expires: 6 June 2027                                          Cloudflare
+Expires: 19 June 2027                                         Cloudflare
                                                                B. Pitman
                                                                     ISRG
                                                              E. Rescorla
                                                              Independent
                                                               C. A. Wood
                                                               Cloudflare
-                                                         3 December 2026
+                                                        16 December 2026
 
 
   Distributed Aggregation Protocol for Privacy Preserving Measurement
@@ -64,7 +64,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 6 June 2027.
+   This Internet-Draft will expire on 19 June 2027.
 
 Copyright Notice
 
@@ -212,6 +212,10 @@ Table of Contents
 1.1.  Change Log
 
    (RFC EDITOR: Remove this section.)
+
+   22:
+
+   *  IANA considerations tweaks (#807)
 
    21:
 
@@ -5009,15 +5013,17 @@ Table of Contents
 
    The initial contents of this registry listed in Table 2.
 
-           +=======+=================+=========================+
-           | Value | Name            | Reference               |
-           +=======+=================+=========================+
-           | 0x00  | reserved        | Section 5 of RFC XXXX   |
-           +-------+-----------------+-------------------------+
-           | 0x01  | time_interval   | Section 5.1 of RFC XXXX |
-           +-------+-----------------+-------------------------+
-           | 0x02  | leader_selected | Section 5.2 of RFC XXXX |
-           +-------+-----------------+-------------------------+
+         +===========+=================+=========================+
+         | Value     | Name            | Reference               |
+         +===========+=================+=========================+
+         | 0x00      | RESERVED        | Section 5 of RFC XXXX   |
+         +-----------+-----------------+-------------------------+
+         | 0x01      | time_interval   | Section 5.1 of RFC XXXX |
+         +-----------+-----------------+-------------------------+
+         | 0x02      | leader_selected | Section 5.2 of RFC XXXX |
+         +-----------+-----------------+-------------------------+
+         | 0x03-0xFF | Unassigned      |                         |
+         +-----------+-----------------+-------------------------+
 
               Table 2: Initial contents of the DAP Batch Mode
                            Identifiers registry.
@@ -5036,16 +5042,17 @@ Table of Contents
 
    The initial contents of this registry are listed in Table 3.
 
-          +========+===============+===========================+
-          | Value  | Name          | Reference                 |
-          +========+===============+===========================+
-          | 0x0000 | reserved      | Section 9.2.2 of RFC XXXX |
-          +--------+---------------+---------------------------+
-          | 0x0001 | task_interval | Section 4.2.3 of RFC XXXX |
-          +--------+---------------+---------------------------+
+       +===============+===============+===========================+
+       | Value         | Name          | Reference                 |
+       +===============+===============+===========================+
+       | 0x0000        | RESERVED      | Section 9.2.2 of RFC XXXX |
+       +---------------+---------------+---------------------------+
+       | 0x0001        | task_interval | Section 4.2.3 of RFC XXXX |
+       +---------------+---------------+---------------------------+
+       | 0x0002-0xFFFF | Unassigned    |                           |
+       +---------------+---------------+---------------------------+
 
-             Table 3: Initial contents of the Task Extensions
-                                registry.
+         Table 3: Initial contents of the Task Extensions registry.
 
 9.2.3.  Aggregation Job Extensions Registry
 
@@ -5062,16 +5069,20 @@ Table of Contents
 
    The initial contents of this registry are listed in Table 4.
 
-     +========+==========================+===========================+
-     | Value  | Name                     | Reference                 |
-     +========+==========================+===========================+
-     | 0x0000 | reserved                 | Section 9.2.3 of RFC XXXX |
-     +--------+--------------------------+---------------------------+
-     | 0x0001 | leader_selected_batch_id | Section 5.2.2 of RFC XXXX |
-     +--------+--------------------------+---------------------------+
+       +===============+==========================+===============+
+       | Value         | Name                     | Reference     |
+       +===============+==========================+===============+
+       | 0x0000        | RESERVED                 | Section 9.2.3 |
+       |               |                          | of RFC XXXX   |
+       +---------------+--------------------------+---------------+
+       | 0x0001        | leader_selected_batch_id | Section 5.2.2 |
+       |               |                          | of RFC XXXX   |
+       +---------------+--------------------------+---------------+
+       | 0x0002-0xFFFF | Unassigned               |               |
+       +---------------+--------------------------+---------------+
 
-            Table 4: Initial contents of the DAP Aggregation Job
-                       Extension Identifiers registry
+           Table 4: Initial contents of the DAP Aggregation Job
+                      Extension Identifiers registry
 
 9.2.4.  Report Extensions Registry
 
@@ -5088,14 +5099,16 @@ Table of Contents
 
    The initial contents of this registry are listed in Table 5.
 
-             +========+==========+===========================+
-             | Value  | Name     | Reference                 |
-             +========+==========+===========================+
-             | 0x0000 | reserved | Section 9.2.4 of RFC XXXX |
-             +--------+----------+---------------------------+
+        +===============+============+===========================+
+        | Value         | Name       | Reference                 |
+        +===============+============+===========================+
+        | 0x0000        | RESERVED   | Section 9.2.4 of RFC XXXX |
+        +---------------+------------+---------------------------+
+        | 0x0001-0xFFFF | Unassigned |                           |
+        +---------------+------------+---------------------------+
 
-                Table 5: Initial contents of the DAP Report
-                      Extension Identifiers registry.
+          Table 5: Initial contents of the DAP Report Extension
+                          Identifiers registry.
 
 9.2.5.  Collection Job Extensions Registry
 
@@ -5112,16 +5125,17 @@ Table of Contents
 
    The initial contents of this registry are listed in Table 6.
 
-                     +========+==========+===========+
-                     | Value  | Name     | Reference |
-                     +========+==========+===========+
-                     | 0x0000 | reserved | RFC XXXX  |
-                     +--------+----------+-----------+
+                +===============+============+===========+
+                | Value         | Name       | Reference |
+                +===============+============+===========+
+                | 0x0000        | RESERVED   | RFC XXXX  |
+                +---------------+------------+-----------+
+                | 0x0001-0xFFFF | Unassigned |           |
+                +---------------+------------+-----------+
 
-                        Table 6: Initial contents of
-                           the DAP Collection Job
-                           Extension Identifiers
-                                 registry.
+                   Table 6: Initial contents of the DAP
+                   Collection Job Extension Identifiers
+                                registry.
 
 9.2.6.  Report Errors Registry
 
@@ -5136,31 +5150,44 @@ Table of Contents
 
    The initial contents of this registry are listed below in Table 7.
 
-     +=======+=============================+=========================+
-     | Value | Name                        | Reference               |
-     +=======+=============================+=========================+
-     | 0x00  | reserved                    | Section 4.1 of RFX XXXX |
-     +-------+-----------------------------+-------------------------+
-     | 0x01  | batch_collected             | Section 4.1 of RFX XXXX |
-     +-------+-----------------------------+-------------------------+
-     | 0x02  | report_replayed             | Section 4.1 of RFX XXXX |
-     +-------+-----------------------------+-------------------------+
-     | 0x03  | report_dropped              | Section 4.1 of RFX XXXX |
-     +-------+-----------------------------+-------------------------+
-     | 0x04  | hpke_unknown_config_id      | Section 4.1 of RFX XXXX |
-     +-------+-----------------------------+-------------------------+
-     | 0x05  | hpke_decrypt_error          | Section 4.1 of RFX XXXX |
-     +-------+-----------------------------+-------------------------+
-     | 0x06  | vdaf_verify_error           | Section 4.1 of RFX XXXX |
-     +-------+-----------------------------+-------------------------+
-     | 0x07  | invalid_message             | Section 4.1 of RFX XXXX |
-     +-------+-----------------------------+-------------------------+
-     | 0x08  | report_too_early            | Section 4.1 of RFX XXXX |
-     +-------+-----------------------------+-------------------------+
-     | 0x09  | unknown_verification_key_id | Section 4.1 of RFC XXXX |
-     +-------+-----------------------------+-------------------------+
-     | 0x0A  | unsupported_extension       | Section 4.1 of RFC XXXX |
-     +-------+-----------------------------+-------------------------+
+   +===========+=============================+=========================+
+   | Value     | Name                        | Reference               |
+   +===========+=============================+=========================+
+   | 0x00      | RESERVED                    | Section 4.1             |
+   |           |                             | of RFX XXXX             |
+   +-----------+-----------------------------+-------------------------+
+   | 0x01      | batch_collected             | Section 4.1             |
+   |           |                             | of RFX XXXX             |
+   +-----------+-----------------------------+-------------------------+
+   | 0x02      | report_replayed             | Section 4.1             |
+   |           |                             | of RFX XXXX             |
+   +-----------+-----------------------------+-------------------------+
+   | 0x03      | report_dropped              | Section 4.1             |
+   |           |                             | of RFX XXXX             |
+   +-----------+-----------------------------+-------------------------+
+   | 0x04      | hpke_unknown_config_id      | Section 4.1             |
+   |           |                             | of RFX XXXX             |
+   +-----------+-----------------------------+-------------------------+
+   | 0x05      | hpke_decrypt_error          | Section 4.1             |
+   |           |                             | of RFX XXXX             |
+   +-----------+-----------------------------+-------------------------+
+   | 0x06      | vdaf_verify_error           | Section 4.1             |
+   |           |                             | of RFX XXXX             |
+   +-----------+-----------------------------+-------------------------+
+   | 0x07      | invalid_message             | Section 4.1             |
+   |           |                             | of RFX XXXX             |
+   +-----------+-----------------------------+-------------------------+
+   | 0x08      | report_too_early            | Section 4.1             |
+   |           |                             | of RFX XXXX             |
+   +-----------+-----------------------------+-------------------------+
+   | 0x09      | unknown_verification_key_id | Section 4.1             |
+   |           |                             | of RFC XXXX             |
+   +-----------+-----------------------------+-------------------------+
+   | 0x0A      | unsupported_extension       | Section 4.1             |
+   |           |                             | of RFC XXXX             |
+   +-----------+-----------------------------+-------------------------+
+   | 0x0B-0xFF | Unassigned                  |                         |
+   +-----------+-----------------------------+-------------------------+
 
        Table 7: Initial contents of the DAP Report Error Identifiers
                                  registry.
