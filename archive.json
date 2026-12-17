@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-15T18:19:02.507555+00:00",
+  "timestamp": "2026-12-17T04:40:16.573651+00:00",
   "repo": "ietf-wg-ppm/draft-ietf-ppm-dap",
   "labels": [
     {
@@ -95366,24 +95366,26 @@
       "id": "PR_kwDOFEJYQs8AAAABVORJNQ",
       "title": "IANA feedback on registries",
       "url": "https://github.com/ietf-wg-ppm/draft-ietf-ppm-dap/pull/807",
-      "state": "OPEN",
+      "state": "MERGED",
       "author": "tgeoghegan",
       "authorAssociation": "COLLABORATOR",
       "assignees": [],
       "labels": [],
       "body": "- `reserved` -> `RESERVED`\n- explicitly indicate unassigned codepoint ranges",
       "createdAt": "2026-12-08T18:53:34Z",
-      "updatedAt": "2026-12-14T14:28:52Z",
+      "updatedAt": "2026-12-16T00:00:34Z",
       "baseRepository": "ietf-wg-ppm/draft-ietf-ppm-dap",
       "baseRefName": "main",
       "baseRefOid": "16e64b50bf5a4a1d67c102723578cfbda309d5c9",
       "headRepository": "ietf-wg-ppm/draft-ietf-ppm-dap",
       "headRefName": "timg-iana-stuff",
       "headRefOid": "503ea3336d8af30511e4c2d1e31c1c27ebc36198",
-      "closedAt": null,
-      "mergedAt": null,
-      "mergedBy": null,
-      "mergeCommit": null,
+      "closedAt": "2026-12-16T00:00:34Z",
+      "mergedAt": "2026-12-16T00:00:34Z",
+      "mergedBy": "tgeoghegan",
+      "mergeCommit": {
+        "oid": "2a52790e45a1ae7c63c3e9366719db9b30774e47"
+      },
       "comments": [],
       "reviews": [
         {
